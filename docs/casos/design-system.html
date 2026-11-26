@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Un design system para cuatro squads · Alesandro Mingarelli</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Un design system para cuatro squads: de 22% a 84% de reutilización. Sistemas y colaboración con ingeniería en una software factory internacional.">
+<meta property="og:title" content="Un design system para cuatro squads · Alesandro Mingarelli">
+<meta property="og:description" content="Un design system para cuatro squads: de 22% a 84% de reutilización. Sistemas y colaboración con ingeniería en una software factory internacional.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0C0F">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Alesandro Mingarelli, inicio"><i></i>alesandro.mingarelli</a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="../index.html#casos">/casos</a><a href="../index.html#liderazgo">/liderazgo</a><a href="../index.html#sobre-mi">/sobre-mí</a><a href="../index.html#contacto">/contacto</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="case-head">
+  <div class="wrap">
+    <p class="crumb"><a href="../index.html#casos">← casos</a> &nbsp;/&nbsp; 03 · design system</p>
+    <h1 class="case-title">Un design system para cuatro squads: de 22% a 84% de reutilización</h1>
+    <p class="lead">Sistemas y colaboración con ingeniería en una software factory internacional</p>
+    <div class="facts"><div><span class="label">Empresa</span><span>Software factory internacional (Coderio)</span></div><div><span class="label">Clientes</span><span>SaaS, fintech y e-commerce · EE. UU. y LATAM</span></div><div><span class="label">Período</span><span>Sep 2020 – Ago 2022</span></div><div><span class="label">Rol</span><span>Lead UX/UI Designer</span></div><div><span class="label">Equipo</span><span>5 diseñadores · 30+ devs · 4 squads</span></div></div>
+  </div>
+</section>
+<div class="wrap"><div class="tiles"><div class="card tile">
+  <p class="l">Reutilización de componentes en vistas nuevas</p>
+  <p class="v num" aria-label="de 22% a 84%"><s>22%</s><b data-count>84%</b></p>
+  <span class="delta">+62 pp</span>
+</div><div class="card tile">
+  <p class="l">Handoff y aclaraciones (horas por sprint)</p>
+  <p class="v num" aria-label="de 14 a 8"><s>14</s><b data-count>8</b></p>
+  <span class="delta">−43%</span>
+</div><div class="card tile">
+  <p class="l">Tickets devueltos por QA por inconsistencias de UI</p>
+  <p class="v num" aria-label="de 40% a 12%"><s>40%</s><b data-count>12%</b></p>
+  <span class="delta">−28 pp</span>
+</div><div class="card tile">
+  <p class="l">Bugs de UI en producción por mes</p>
+  <p class="v num" aria-label="de 24 a 5"><s>24</s><b data-count>5</b></p>
+  <span class="delta">−79%</span>
+</div></div></div>
+
+<div class="wrap">
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 01</p><h2 class="h3">El desafío</h2></div><div class="sec-body"><p class="prose">Cada squad construía sus componentes desde cero, y lo mismo se veía distinto y se comportaba distinto en cada producto. Los desarrolladores perdían horas interpretando specs, y QA visual devolvía el 40% de los tickets. Esa fragmentación también le pegaba al onboarding de los usuarios finales.</p></div></section>
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 02</p><h2 class="h3">Qué decidí</h2></div><div class="sec-body"><div class="card decision"><span class="n">01</span><div><h3 class="h4">Empezar por una auditoría, no por una librería</h3><p>Relevé los 4 productos principales y prioricé 35 componentes core, con la regla 80/20, en vez de diseñar cientos de piezas de golpe.</p></div></div><div class="card decision"><span class="n">02</span><div><h3 class="h4">Tokens semánticos sincronizados con código</h3><p>Color, tipografía, espaciado y estados, preparados para theming multimarca y con WCAG 2.1 AA desde el token base.</p></div></div><div class="card decision"><span class="n">03</span><div><h3 class="h4">Gobernanza compartida con ingeniería</h3><p>Design-dev pairing antes de cerrar cada sprint, un champion del sistema por squad, contribución federada y el 15% de la capacidad del sprint reservado para evolucionar el sistema.</p></div></div></div></section>
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 03</p><h2 class="h3">El sistema</h2></div><div class="sec-body"><figure class="fig" data-reveal>
+  <div class="fig-media"><div class="paper ds">
+  <div class="ds-grid">
+    <div class="ds-cell c2"><p class="lab">Color · marca</p><div class="sw"><div><i style="background:#3B5BDB"></i><span>primary</span><span class="hex">#3B5BDB</span></div><div><i style="background:#2F4AC0"></i><span>primary-strong</span><span class="hex">#2F4AC0</span></div><div><i style="background:#E7ECFD;box-shadow:inset 0 0 0 1px #D1D5DB"></i><span>primary-soft</span><span class="hex">#E7ECFD</span></div></div></div>
+    <div class="ds-cell c2"><p class="lab">Color · neutros</p><div class="sw"><div><i style="background:#111827"></i><span>text</span><span class="hex">#111827</span></div><div><i style="background:#4B5563"></i><span>text-muted</span><span class="hex">#4B5563</span></div><div><i style="background:#E5E7EB;box-shadow:inset 0 0 0 1px #D1D5DB"></i><span>border</span><span class="hex">#E5E7EB</span></div><div><i style="background:#F9FAFB;box-shadow:inset 0 0 0 1px #D1D5DB"></i><span>surface</span><span class="hex">#F9FAFB</span></div></div></div>
+    <div class="ds-cell c4"><p class="lab">Color · estados</p><div class="sw"><div><i style="background:#16A34A"></i><span>success</span><span class="hex">#16A34A</span></div><div><i style="background:#D97706"></i><span>warning</span><span class="hex">#D97706</span></div><div><i style="background:#DC2626"></i><span>error</span><span class="hex">#DC2626</span></div><div><i style="background:#2563EB"></i><span>info</span><span class="hex">#2563EB</span></div></div></div>
+    <div class="ds-cell c2"><p class="lab">Tipografía</p><div class="ds-type">
+      <div><span style="font:700 32px/1.1 var(--f-body)">Display</span><span class="tok">display · 32/36 · bold</span></div>
+      <div><span style="font:600 20px/1.2 var(--f-body)">Heading</span><span class="tok">heading · 20/24 · semibold</span></div>
+      <div><span style="font:400 16px/1.4 var(--f-body)">Body</span><span class="tok">body · 16/24 · regular</span></div>
+      <div><span style="font:400 12px/1.3 var(--f-body)">Caption</span><span class="tok">caption · 12/16 · regular</span></div>
+    </div></div>
+    <div class="ds-cell"><p class="lab">Espaciado</p><div class="ds-space"><div><i style="width:10px"></i><span class="tok">space/4</span></div><div><i style="width:20px"></i><span class="tok">space/8</span></div><div><i style="width:30px"></i><span class="tok">space/12</span></div><div><i style="width:40px"></i><span class="tok">space/16</span></div><div><i style="width:60px"></i><span class="tok">space/24</span></div><div><i style="width:80px"></i><span class="tok">space/32</span></div><div><i style="width:120px"></i><span class="tok">space/48</span></div></div></div>
+    <div class="ds-cell"><p class="lab">Radios</p><div class="ds-rad"><div><i style="border-radius:4px"></i><span class="tok">radius/4</span></div><div><i style="border-radius:8px"></i><span class="tok">radius/8</span></div><div><i style="border-radius:12px"></i><span class="tok">radius/12</span></div><div><i style="border-radius:999px"></i><span class="tok">radius/pill</span></div></div></div>
+    <div class="ds-cell c4"><p class="lab">Elevación</p><div class="ds-elev"><div style="box-shadow:0 1px 2px rgb(17 24 39 / .08)"><span class="tok">shadow/sm</span></div><div style="box-shadow:0 4px 12px rgb(17 24 39 / .10)"><span class="tok">shadow/md</span></div><div style="box-shadow:0 16px 32px rgb(17 24 39 / .14)"><span class="tok">shadow/lg</span></div></div></div>
+  </div>
+</div></div>
+  <figcaption><span class="cap">01 · Tokens</span><span>Color, tipografía, espaciado, radios y elevación: la base que comparten diseño y código.</span></figcaption>
+</figure><figure class="fig" data-reveal>
+  <div class="fig-media"><div class="paper ds">
+  <div class="ds-grid c3">
+    <div class="ds-cell"><p class="lab">Botones</p>
+      <div class="row-w"><span class="pbtn p">Agregar</span><span class="pbtn s">Ver detalle</span></div>
+      <div class="row-w"><span class="pbtn g">Cancelar</span><span class="pbtn d">Sin stock</span></div>
+      <div class="row-w al"><span class="pbtn p sm">sm</span><span class="pbtn p">md</span><span class="pbtn p lg">lg</span></div>
+    </div>
+    <div class="ds-cell"><p class="lab">Campos</p>
+      <div class="inp">Buscar productos</div>
+      <div class="inp focus">Leche ent</div>
+      <div><div class="inp err">correo@</div><p class="inp-help">Ingresá un correo válido</p></div>
+      <div class="inp dis">Deshabilitado</div>
+    </div>
+    <div class="ds-cell"><p class="lab">Selección <em>interactivo</em></p>
+      <label class="ck"><input type="checkbox" checked> Recibir ofertas</label>
+      <label class="ck"><input type="checkbox"> Guardar dirección</label>
+      <label class="ck"><input type="radio" name="ds-r" checked> Envío a domicilio</label>
+      <label class="ck"><input type="radio" name="ds-r"> Retiro en tienda</label>
+      <label class="tg"><input type="checkbox" checked><span></span> Notificaciones</label>
+    </div>
+    <div class="ds-cell"><p class="lab">Badges y tags</p>
+      <div class="row-w"><span class="badge b-info">Nuevo</span><span class="badge b-sale">−20%</span><span class="badge b-ok">Envío gratis</span><span class="badge b-mute">Agotado</span></div>
+      <div class="row-w"><span class="tag2">Lácteos ✕</span><span class="tag2">Sin lactosa ✕</span></div>
+    </div>
+    <div class="ds-cell"><p class="lab">Tabs <em>interactivo</em></p>
+      <div class="tabs" role="tablist"><button role="tab" class="on" aria-selected="true">Descripción</button><button role="tab" aria-selected="false">Detalles</button><button role="tab" aria-selected="false">Opiniones</button></div>
+      <p class="crumbs">Inicio › Lácteos y huevos › Yogurt</p>
+      <div class="pager"><span>‹</span><span class="on">1</span><span>2</span><span>3</span><span>…</span><span>12</span><span>›</span></div>
+    </div>
+    <div class="ds-cell"><p class="lab">Alertas</p>
+      <div class="alert a-info">Tu pedido llega hoy entre 4 y 6 p. m.</div>
+      <div class="alert a-warn">Quedan 2 unidades.</div>
+      <div class="alert a-err">No pudimos procesar el pago.</div>
+    </div>
+    <div class="ds-cell"><p class="lab">Cantidad y valoración</p>
+      <div class="row-w al"><span class="qty"><span>−</span><b>2</b><span>+</span></span><span class="stars" aria-label="4,2 de 5">★★★★<s>★</s> <small>4,2 (128)</small></span></div>
+    </div>
+    <div class="ds-cell"><p class="lab">Toast</p><div class="toast">Agregado al carrito <b>Deshacer</b></div></div>
+    <div class="ds-cell"><p class="lab">Avatar y tooltip</p><div class="row-w al"><span class="pav">AT</span><span class="pav s2">MR</span><span class="tip">Precio por kg</span></div></div>
+  </div>
+</div></div>
+  <figcaption><span class="cap">02 · Componentes</span><span>Los 35 componentes core salen de estos tokens. Los controles de selección y los tabs se pueden probar.</span></figcaption>
+</figure><figure class="fig" data-reveal>
+  <div class="fig-media"><div class="paper ds anat">
+  <div class="anat-stage">
+    <div class="pcard big">
+      <span class="mk" style="top:0;left:-11px">1</span>
+      <div class="pimg img q0"><b>−20%</b><span class="mk" style="top:17px;right:-40px">3</span><span class="mk" style="top:50%;right:-40px">2</span></div>
+      <p class="pt">Pack familiar de yogurt griego natural sin azúcar 6 × 150 g<span class="mk" style="top:50%;right:-40px">4</span></p>
+      <p class="pp">S/ 21.90<s>S/ 27.40</s><span class="mk" style="top:50%;right:-40px">5</span></p>
+      <span class="pbtn p">Agregar<span class="mk" style="top:50%;right:-40px">6</span></span>
+    </div>
+  </div>
+  <ol class="anat-list">
+    <li><b>Contenedor</b><span>padding space/12 · radius/12 · borde 1 px</span></li>
+    <li><b>Imagen</b><span>proporción 4:3 sobre surface</span></li>
+    <li><b>Badge</b><span>arriba a la izquierda, uno como máximo</span></li>
+    <li><b>Título</b><span>body/14, dos líneas y truncado</span></li>
+    <li><b>Precio</b><span>actual en bold + anterior tachado</span></li>
+    <li><b>Acción</b><span>botón primario de ancho completo</span></li>
+  </ol>
+</div></div>
+  <figcaption><span class="cap">03 · Anatomía de la product card</span><span>Cada parte documentada dentro del componente, con sus tokens y sus límites.</span></figcaption>
+</figure><figure class="fig" data-reveal>
+  <div class="fig-media"><div class="theme-demo">
+  <div class="seg" role="group" aria-label="Elegí la marca"><button type="button" class="on" data-brand="a" aria-pressed="true">Marca A</button><button type="button" data-brand="b" aria-pressed="false">Marca B</button></div>
+  <div class="paper store brand-a">
+    <div class="st-top"><span class="st-logo">Marca <b>A</b></span><span class="st-search">Buscar productos</span><span class="st-cart">Carrito · 2</span></div>
+    <div class="st-cats"><span class="on">Lácteos</span><span>Frutas</span><span>Panadería</span><span>Bebidas</span></div>
+    <div class="st-grid"><div class="pcard"><div class="pimg img q0"><b>Nuevo</b></div><p class="pt">Yogurt griego natural 1 kg</p><p class="pp">S/ 14.90</p><span class="pbtn p">Agregar</span></div><div class="pcard"><div class="pimg img q1"></div><p class="pt">Palta Hass x kg</p><p class="pp">S/ 8.90</p><span class="pbtn p">Agregar</span></div><div class="pcard"><div class="pimg img q2"><b>−10%</b></div><p class="pt">Pan de molde integral</p><p class="pp">S/ 7.50</p><span class="pbtn p">Agregar</span></div></div>
+  </div>
+</div></div>
+  <figcaption><span class="cap">04 · Theming multimarca</span><span>Mismos componentes con dos sets de tokens: cambian color, radios y tipografía; la estructura no. Probalo con el selector.</span></figcaption>
+</figure><p class="illus-note">Ilustrativo: los productos reales son de clientes bajo NDA; acá se muestra la estructura del sistema con una marca genérica.</p></div></section>
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 04</p><h2 class="h3">Resultados</h2></div><div class="sec-body"><div class="results"><div class="card chart-card">
+  <p class="label">Cobertura del design system · %</p>
+  <svg class="chart" viewBox="0 0 460 290" role="img" aria-label="Cobertura del design system · %: Q1 21 22%, Q2 21 54%, Q3 21 73%, Q4 21 84%">
+    <defs><linearGradient id="g03" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--accent);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:0"/></linearGradient></defs>
+    <line class="grid" x1="20" y1="40" x2="440" y2="40"/><line class="grid" x1="20" y1="110" x2="440" y2="110"/><line class="grid" x1="20" y1="180" x2="440" y2="180"/><line class="grid" x1="20" y1="250" x2="440" y2="250"/>
+    <path d="M40 203.8 L170 136.6 L300 96.7 L420 73.6 L420 250 L40 250 Z" fill="url(#g03)"/>
+    <path class="line" d="M40 203.8 L170 136.6 L300 96.7 L420 73.6"/>
+    <circle class="dot" cx="40" cy="203.8" r="5"/><circle class="dot" cx="170" cy="136.6" r="5"/><circle class="dot" cx="300" cy="96.7" r="5"/>
+    <circle class="end" cx="420" cy="73.6" r="6"/>
+    <text class="v" x="40" y="189.8" text-anchor="middle">22%</text><text class="v" x="170" y="122.6" text-anchor="middle">54%</text><text class="v" x="300" y="82.7" text-anchor="middle">73%</text><text class="v last" x="420" y="59.6" text-anchor="middle">84%</text>
+    <text class="x" x="40" y="280" text-anchor="middle">Q1 21</text><text class="x" x="170" y="280" text-anchor="middle">Q2 21</text><text class="x" x="300" y="280" text-anchor="middle">Q3 21</text><text class="x" x="420" y="280" text-anchor="middle">Q4 21</text>
+  </svg>
+</div><div class="side"><div class="card tile">
+  <p class="l">Desarrollo frontend de una vista estándar (días)</p>
+  <p class="v num" aria-label="de 5 a 2,8"><s>5</s><b data-count>2,8</b></p>
+  <span class="delta">−44%</span>
+</div><div class="card tile">
+  <p class="l">Componentes que cumplen WCAG 2.1 AA</p>
+  <p class="v num" aria-label="de 45% a 96%"><s>45%</s><b data-count>96%</b></p>
+  <span class="delta">+51 pp</span>
+</div></div></div><p class="small muted">Hitos: auditoría y tokens base (Q1), kit core de 35 componentes (Q2), integración con los 4 squads (Q3) y gobernanza con WCAG 2.1 (Q4).</p></div></section>
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 05</p><h2 class="h3">Lo que aprendí</h2></div><div class="sec-body"><div class="quote"><p>La documentación en archivos externos no la leía nadie; funcionó cuando pasó a vivir dentro de los componentes de Figma, con propiedades claras y ejemplos de qué hacer y qué no.</p><p>La v1 salió sin canal de soporte y los devs seguían creando variantes locales, hasta que sumamos un canal dedicado y revisiones semanales de 30 minutos. Y diseñamos variantes resilientes desde el inicio, porque componentes como las product cards se rompían con títulos o badges largos.</p></div></div></section>
+<section class="sec"><div class="sec-head"><p class="eyebrow">// 06</p><h2 class="h3">Métodos y stakeholders</h2></div><div class="sec-body"><p class="label">Métodos</p><div class="chips"><span class="chip">Auditoría de UI</span><span class="chip">Inventario de componentes</span><span class="chip">Atomic design</span><span class="chip">Tokens en Figma y Zeplin</span><span class="chip">Pruebas de usabilidad de componentes</span><span class="chip">Métricas de ciclo en Jira</span></div><p class="label" style="margin-top:8px">Stakeholders</p><div class="chips"><span class="chip">VP de Ingeniería</span><span class="chip">Frontend tech leads</span><span class="chip">Product Owners internacionales</span></div></div></section>
+</div>
+<div class="wrap next"><a href="plataforma-aduanera.html"><span><span class="label">Siguiente caso</span><span class="h3" style="display:block">04 · De 3,5 horas a 38 minutos por despacho: una plataforma aduanera con IA</span></span><span aria-hidden="true">→</span></a></div>
+</main>
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <p class="eyebrow">// contacto</p>
+    <h2>¿Buscás a alguien para liderar tu equipo de diseño? <span>Hablemos.</span></h2>
+    <div class="mail">
+      <a class="btn btn-primary" href="mailto:alesandromingarelli@gmail.com">Escribime</a>
+      <code id="mail">alesandromingarelli@gmail.com</code>
+      <button class="btn" type="button" data-copy="alesandromingarelli@gmail.com" aria-controls="mail">Copiar</button>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://www.linkedin.com/in/amingarelli/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="../cv/Alesandro-Mingarelli-CV.pdf" target="_blank" rel="noopener">Ver CV ↗</a>
+    </div>
+    <footer class="footer"><span>© 2026 Alesandro Mingarelli</span><span>Córdoba, Argentina</span></footer>
+  </div>
+</section>
+<script src="../assets/site.js"></script>
+</body>
+</html>
