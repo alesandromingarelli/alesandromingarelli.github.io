@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alesandro Mingarelli · CV</title>
+<style>
+/* CV en inglés: mismo diseño que el CV en español. Se exporta a PDF con `node cv-en/make-pdf.mjs`. */
+@page { size: A4; margin: 13mm 14mm 12mm; }
+:root { --ink: #1B1B1F; --mut: #6B7080; --rule: #1B1B1F; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Source Sans 3', 'Source Sans Pro', Arial, sans-serif; color: var(--ink); font-size: 10.6pt; line-height: 1.42; }
+.page { width: 100%; }
+header { text-align: center; margin-bottom: 9mm; }
+h1 { font-family: 'Fira Sans', Arial, sans-serif; font-weight: 400; font-size: 27pt; letter-spacing: .09em; line-height: 1.1; }
+.sub { margin-top: 3mm; display: flex; justify-content: center; flex-wrap: wrap; gap: 5mm; font-size: 8.6pt; letter-spacing: .04em; text-transform: uppercase; }
+.sub span { display: inline-flex; align-items: center; gap: 1.4mm; }
+.sub svg { width: 8pt; height: 8pt; }
+.cols { display: grid; grid-template-columns: 51mm 1fr; gap: 8mm; }
+aside { text-align: center; }
+aside h3 { font-family: 'Fira Sans', Arial, sans-serif; font-weight: 400; font-size: 11pt; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 2mm; }
+aside h3::before, aside h3::after { content: ""; display: inline-block; width: 5px; height: 5px; border: 1.3px solid var(--ink); border-radius: 50%; vertical-align: middle; margin: 0 2.4mm 2px; }
+aside section { margin-bottom: 6.5mm; }
+aside a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.skill { padding-bottom: 2.6mm; margin-bottom: 2.6mm; border-bottom: 2px solid var(--rule); }
+.skill:last-child { border-bottom: 0; }
+main section { position: relative; margin-bottom: 4mm; }
+.sh { display: flex; align-items: center; gap: 3mm; margin-left: -9mm; margin-bottom: 2mm; }
+.sh svg { width: 10pt; height: 10pt; }
+.sh h2 { font-family: 'Fira Sans', Arial, sans-serif; font-weight: 400; font-size: 12pt; letter-spacing: .05em; text-transform: uppercase; }
+.tl { position: relative; padding-left: 0; }
+.tl::before { content: ""; position: absolute; left: -7.2mm; top: 1mm; bottom: 1mm; border-left: 1.3px solid var(--ink); }
+.item { position: relative; margin-bottom: 3.6mm; }
+.item h4, .item .date { break-after: avoid; }
+.item li, .item p { break-inside: avoid; }
+.item::before { content: ""; position: absolute; left: calc(-7.2mm - 3px); top: 1.6mm; width: 5px; height: 5px; border: 1.3px solid var(--ink); background: #fff; border-radius: 50%; }
+.item h4 { font-weight: 600; font-size: 10.6pt; }
+.date { color: var(--mut); font-size: 9.6pt; margin-bottom: 1.2mm; }
+.item ul { padding-left: 7mm; }
+.item li { margin-bottom: .9mm; }
+.item li b, .item p b { font-weight: 600; }
+.item p { margin-bottom: 1.2mm; }
+.profile p { margin-left: 0; }
+.edu .item { margin-bottom: 2.2mm; }
+.edu .item h4 { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>ALESANDRO MINGARELLI</h1>
+    <p class="sub">
+      <span>Lead Product Designer | UX/UI Design Manager &amp; AI Strategist</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Córdoba, Argentina</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>+5493512181000</span>
+    </p>
+  </header>
+
+  <div class="cols">
+    <aside>
+      <section><h3>Details</h3><p>Córdoba<br>Argentina<br><a href="tel:+5493512181000">+5493512181000</a><br><a href="mailto:alesandromingarelli@gmail.com">alesandromingarelli@gmail.com</a></p></section>
+      <section><h3>Links</h3><p><a href="https://www.linkedin.com/in/amingarelli/">linkedin.com/in/amingarelli/</a></p></section>
+      <section><h3>Skills</h3>
+        <p class="skill">Management: Design Operations (DesignOps), Mentoring, Product-Led Growth (PLG), Stakeholder Management, Remote Team Leadership</p>
+        <p class="skill">Innovation &amp; AI: AI Workflow Optimization, Prompt Engineering for Design, Figma AI, Magician, Midjourney, Claude/ChatGPT (Research)</p>
+        <p class="skill">Methodologies: Design Thinking, Agile (Scrum/Kanban), Design Sprints, Continuous Discovery, Accessibility (WCAG 2.1)</p>
+        <p class="skill">Tech Stack: Figma (Advanced), Framer, Design Systems, Hotjar, Google Analytics, Maze, Zeplin</p>
+      </section>
+      <section><h3>Languages</h3><p class="skill" style="border-bottom:2px solid var(--rule)">English C2<br>Spanish (native)</p></section>
+    </aside>
+
+    <main>
+      <section class="profile">
+        <div class="sh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5z"/></svg><h2>Profile</h2></div>
+        <div class="tl"><div class="item" style="margin-bottom:0"><p>Product design leader with extensive experience managing multidisciplinary teams and developing talent in the UX/UI ecosystem. Specialized in scaling high-impact digital products through Design Thinking and Design Sprints. Expert in optimizing workflows through <b>Design Operations (DesignOps)</b> and the strategic integration of <b>Generative AI</b> to boost operational efficiency and innovation. Focused on aligning design vision with business outcomes and product growth.</p></div></div>
+      </section>
+
+      <section>
+        <div class="sh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 3h6a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2zm0 4h6V5H9v2z"/></svg><h2>Work Experience</h2></div>
+        <div class="tl">
+          <div class="item"><h4>UX/UI Manager at PwC</h4><p class="date">Aug 2022 — Present</p>
+            <ul>
+              <li><b>Design Leadership &amp; Ops:</b> Led and mentored multidisciplinary teams, implementing DesignOps-based frameworks to standardize processes and scale design production.</li>
+              <li><b>AI Strategy &amp; Integration:</b> Led the adoption of AI tools (Figma AI, Relume, Adobe Firefly) to optimize the product lifecycle, from ideation to advanced prototyping.</li>
+              <li><b>Product Strategy:</b> Ran Design Sprints and user research processes to ground the product roadmap in actionable data and user needs.</li>
+              <li><b>Stakeholder Management:</b> Worked directly with executive leadership and engineering teams to ensure the technical feasibility and business impact of the solutions delivered.</li>
+            </ul></div>
+          <div class="item"><h4>Lead UX/UI Instructor at CoderHouse</h4><p class="date">Jun 2021 — Jun 2025</p>
+            <ul>
+              <li><b>Mentoring &amp; Training:</b> Responsible for the technical and strategic training of future professionals, bringing new AI trends and agile methodologies into the curriculum.</li>
+              <li><b>Teaching Leadership:</b> Supervised projects and developed soft skills in junior and mid-level profiles.</li>
+            </ul></div>
+          <div class="item"><h4>Lead UX/UI at Coderio</h4><p class="date">Sep 2020 — Aug 2022</p>
+            <ul>
+              <li><b>Technical Direction:</b> Oversaw information architecture and interaction design for large-scale international products.</li>
+              <li><b>Process Improvement:</b> Implemented design systems and collaborative workflows that significantly reduced development handoff times.</li>
+            </ul></div>
+          <div class="item"><h4>PMO at Lat Carbon</h4><p class="date">Jan 2025 — Present</p>
+            <ul>
+              <li><b>Process Standardization:</b> Defined methodologies to ensure the scalability of carbon mitigation and offset projects.</li>
+              <li><b>Impact Monitoring:</b> Tracked environmental KPIs (CO2e) and managed timelines for carbon credit certification.</li>
+              <li><b>Compliance &amp; Quality:</b> Ensured compliance with international standards (VCS/Verra, Gold Standard) across the project lifecycle.</li>
+              <li><b>Stakeholder Management:</b> Coordinated auditors, clients and internal teams to ensure transparency and traceability.</li>
+              <li><b>Risk Control:</b> Proactively identified regulatory risks to protect the validity of environmental assets.</li>
+            </ul></div>
+          <div class="item"><h4>App &amp; Front-End Designer (Freelance)</h4><p class="date">Jan 2018 — Present</p>
+            <p>Strategic consulting on UX metrics optimization and conversion analysis for independent digital products.</p>
+            <p>Built digital products from inception to production.</p>
+            <p>Interface design and design systems.</p></div>
+          <div class="item"><h4>Team Leader at Baret Contact Center</h4><p class="date">May 2015 — May 2017</p>
+            <p><b>Team Management:</b> Operational leadership and staff coaching focused on meeting targets and improving individual performance.</p></div>
+        </div>
+      </section>
+
+      <section class="edu">
+        <div class="sh"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8-7-3.8z"/></svg><h2>Education</h2></div>
+        <div class="tl">
+          <div class="item"><h4>Bachelor’s Degree in Industrial Design, National University of Córdoba (UNC)</h4></div>
+          <div class="item"><h4>UX Research Specialization, Acámica</h4></div>
+          <div class="item"><h4>UX/UI Design, Platzi</h4></div>
+          <div class="item"><h4>Product Owner, Udemy</h4></div>
+          <div class="item"><h4>Product Development, Udemy</h4></div>
+          <div class="item"><h4>Team and Product Project Management, Platzi</h4></div>
+          <div class="item"><h4>Design Thinking / Design Sprints, Coursera (Google)</h4></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>

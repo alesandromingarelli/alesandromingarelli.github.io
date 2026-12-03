@@ -19,6 +19,14 @@
 .bar i { display: block; height: 100%; width: var(--w); background: var(--p-pri); border-radius: inherit; transition: width 1.1s cubic-bezier(.2, .7, .2, 1) .15s; }
 .bar.hot i { background: #D97706; }
 
+/* Selector de idioma */
+.nav-right { display: flex; align-items: center; gap: 28px; }
+.lang { display: flex; align-items: center; gap: 6px; padding-left: 24px; border-left: 1px solid var(--line); font: 400 13px/1 var(--f-mono); color: var(--subtle); }
+.lang > * + *::before { content: "·"; margin-right: 6px; color: var(--faint); }
+.lang span[aria-current] { color: var(--accent); }
+.lang a:hover { color: var(--fg); }
+@media (max-width: 860px) { .nav-right { gap: 20px; } .lang { padding-left: 0; border-left: 0; } }
+
 /* Las pantallas en claro usan controles nativos en claro */
 .paper, .phone { color-scheme: light; }
 .pgrid.dim .img { height: 84px; }

@@ -20,7 +20,7 @@
   $$('[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {
       var text = b.getAttribute('data-copy');
-      var done = function () { var t = b.textContent; b.textContent = 'Copiado ✓'; setTimeout(function () { b.textContent = t; }, 1600); };
+      var done = function () { var t = b.textContent; b.textContent = b.getAttribute('data-done') || 'Copied ✓'; setTimeout(function () { b.textContent = t; }, 1600); };
       var fallback = function () {
         var code = document.getElementById(b.getAttribute('aria-controls'));
         if (code) { var r = document.createRange(); r.selectNodeContents(code); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
